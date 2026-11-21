@@ -580,13 +580,13 @@ async function updateNetflixLatestCard() {
 
   // Default fallback values computed dynamically if TMDB fails
   // These variables are also updated by scripts/auto-update.js during server sync
-  let latestEpNum = 1221; // Default fallback
-  let nextEpNum = 1220;
-  let latestEpTitle = "Girls Day Mystery 5 (Part Two)";
+  let latestEpNum = 1222; // Default fallback
+  let nextEpNum = 1222;
+  let latestEpTitle = "Mystery of the Rare Book Library";
   let latestEpStill = null;
   let latestEpDate = "NOW STREAMING";
   let nextEpAirDate = null;
-  let nextEpTitle = "Girls Day Mystery 5 (Part One)";
+  let nextEpTitle = "Mystery of the Rare Book Library";
   let nextEpDate = null;
   let nextEpStill = null;
   let hasUpcoming = false; // Declared at function scope so TMDB block can read/write it

@@ -10047,5 +10047,15 @@ const EPISODES = [
     "netflix": null,
     "animetimes": null,
     "src": "TV Original"
+  },
+  {
+    "n": 1222,
+    "title": "Mystery of the Rare Book Library",
+    "season": "S31",
+    "aired": "2026-11-28",
+    "etv": null,
+    "netflix": null,
+    "animetimes": null,
+    "src": "TV Original"
   }
 ];
