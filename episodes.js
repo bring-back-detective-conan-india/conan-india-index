@@ -10057,5 +10057,35 @@ const EPISODES = [
     "netflix": null,
     "animetimes": null,
     "src": "TV Original"
+  },
+  {
+    "n": 1223,
+    "title": "The Murder of Thirty-One Island",
+    "season": "S31",
+    "aired": "2026-12-12",
+    "etv": null,
+    "netflix": null,
+    "animetimes": null,
+    "src": "TV Original"
+  },
+  {
+    "n": 1224,
+    "title": "The Murder of Thirty-One Island",
+    "season": "S31",
+    "aired": "2026-12-19",
+    "etv": null,
+    "netflix": null,
+    "animetimes": null,
+    "src": "TV Original"
+  },
+  {
+    "n": 1225,
+    "title": "The Murder of Thirty-One Island",
+    "season": "S31",
+    "aired": "2026-12-26",
+    "etv": null,
+    "netflix": null,
+    "animetimes": null,
+    "src": "TV Original"
   }
 ];
